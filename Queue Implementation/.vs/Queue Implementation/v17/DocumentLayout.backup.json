@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Basic-Data-Structure-Implementation\\Queue Implementation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{207B4A1B-8C6D-4930-B2B4-34F5AA13B56C}|Queue Implementation\\Queue Implementation.vcxproj|D:\\Basic-Data-Structure-Implementation\\Queue Implementation\\Queue Implementation\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{207B4A1B-8C6D-4930-B2B4-34F5AA13B56C}|Queue Implementation\\Queue Implementation.vcxproj|solutionrelative:Queue Implementation\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "D:\\Basic-Data-Structure-Implementation\\Queue Implementation\\Queue Implementation\\Source.cpp",
+              "RelativeDocumentMoniker": "Queue Implementation\\Source.cpp",
+              "ToolTip": "D:\\Basic-Data-Structure-Implementation\\Queue Implementation\\Queue Implementation\\Source.cpp",
+              "RelativeToolTip": "Queue Implementation\\Source.cpp",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-07T20:21:02.874Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
