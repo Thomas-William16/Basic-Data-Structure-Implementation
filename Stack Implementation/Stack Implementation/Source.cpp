@@ -29,10 +29,16 @@ public:
 		}
 	}
 	void pop() {
-		Node* delptr = top;
-		top = top->next;
-		delete delptr;
+		if (isEmpty()) {
+			cout << "Stack is Already Empty" << endl;
+		}
+		else {
+			Node* delptr = top;
+			top = top->next;
+			delete delptr;
+		}
 	}
+
 	void display() {
 		Node* temp = top;
 		while (temp != NULL) {
